@@ -22,7 +22,7 @@ require 'vendor/autoload.php';
 Documentação dos serviços disponíveis.
 
 ### Rastrear Encomendas
-Ratreia o objeto/encomenda enviada pelos Correios.
+Ratreia encomenda enviada pelos Correios.
 ```php
 require 'vendor/autoload.php';
 
