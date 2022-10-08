@@ -44,7 +44,7 @@ use Pedrazzi\Correios\Cep;
 // instancia a classe de ceps e endereço
 $cep = new Cep();
 
-// Obtém os endereço do CEP 01153000
+// Obtém os endereços do CEP 01153000
 $result_cep = $cep->get('01153000');
 
 // Obtém todos CEPs com o endereço Avenida São Paulo
